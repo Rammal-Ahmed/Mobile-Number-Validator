@@ -87,9 +87,11 @@ Number: 02111234567 | Total Digits = 11 |
 - Let the user check several numbers in one run
 - Detect the mobile network from the prefix (for example `0300` to `0309`)
 - Read numbers from a file and export the results
+
+
 ## About me
 
-**Rammal Ahmed**
+# **Rammal Ahmed**
 
 **AI & Data Science Enthusiast** | **Microsoft Dynamics 365 CRM Developer** | **Power Platform** | **UI/UX Designer** | **Graphic Designer & Illustrator**
 
@@ -107,7 +109,11 @@ If you found this useful, consider giving it a star ⭐
 
 ## License
 
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details
+
+---
+
+*Developed as part of my Python programming practice*
 
 ---
 
